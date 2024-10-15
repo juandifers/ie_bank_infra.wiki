@@ -155,6 +155,7 @@ The software model for the IE Bank application follows a **three-tier architectu
 | + __init__(self, name, country, currency)  |
 | + save(self)                               |
 +--------------------------------------------+
+```
 
 ## Testing Approach
 The testing approach for the IE Bank Account Management System covers multiple layers to ensure robust validation of the system:
@@ -169,7 +170,7 @@ User Acceptance Testing (UAT): End-users interact with the system in a UAT envir
 Automated functional testing covers the key functionalities of the system:
 - Verify that the root (/) and /accounts endpoints return the expected status codes and responses.
 
-###Account Management Tests:
+### Account Management Tests:
 - GET /accounts: Confirms that a list of accounts is returned with a 200 status code.
 - POST /accounts: Ensures that creating a new account with valid data returns a 200 status code and the correct account details.
 - GET /accounts/: Verifies that retrieving a specific account works as expected.
